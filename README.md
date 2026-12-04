@@ -6,7 +6,15 @@ An intelligent traffic management system developed using **Python, YOLOv8, OpenC
 
 ▶️ **Watch the Project Demonstration:** 
 
-https://github.com/user-attachments/assets/9e9e0ac9-301f-460c-a14a-dc235bddc4a4
+
+https://github.com/user-attachments/assets/a5245933-2cf3-4dfe-b65a-decd63ea9423
+
+
+
+
+
+
+
 
 
 
